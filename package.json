@@ -1,0 +1,18 @@
+{
+  "name": "atms",
+  "version": "1.0.0",
+  "description": "ATMS — AI Trade Management System by Shamnath M",
+  "private": true,
+  "scripts": {
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "dev": "npm-run-all --parallel dev:client dev:server",
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "install:all": "npm run install:server && npm run install:client",
+    "build": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}
